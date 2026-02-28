@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div>
+        <p id="para"></p>
+    </div>
+
+    <script>
+
+        const jokes = [
+            "Why did the web developer walk out of a restaurant? Because of the table layout.",
+            "I told my wife she was drawing her eyebrows too high. She looked surprised.",
+            "Why do programmers always mix up Christmas and Halloween? Because Oct 31 == Dec 25.",
+            "What’s the best thing about Switzerland? I don’t know, but the flag is a big plus.",
+            "Why did the scarecrow win an award? Because he was outstanding in his field!",
+            "My wife told me to stop impersonating a flamingo. I had to put my foot down.",
+            "Why don't scientists trust atoms? Because they make up everything.",
+            "What do you call a fake noodle? An impasta.",
+            "How does a penguin build its house? Igloos it together.",
+            "Why was the computer cold? It left its Windows open.",
+        ];
+        let para = document.getElementById("para")
+
+        setInterval(() => {
+            let rand = Math.floor(Math.random() * jokes.length);
+            para.innerHTML = jokes[rand]
+        }, 3000);
+    </script>
+
+</body>
+
+</html>
